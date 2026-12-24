@@ -887,7 +887,7 @@ img{border-radius:5px}
 @media(max-width:760px){.jobs-list{grid-template-columns:1fr}.job-card,.jobs-empty-state{padding:24px}.job-card h2,.jobs-empty-state h2{font-size:24px}.jobs-apply-section{grid-template-columns:1fr;gap:26px;margin-top:48px;padding:25px 20px}.jobs-apply-copy h2{font-size:29px}.job-card-top{align-items:flex-start;flex-direction:column;gap:8px}}
 
 /* Year-end closure notice */
-.closure-banner{background:var(--orange);color:var(--navy);font-size:12px;line-height:1.6}
+.closure-banner{background:#b42318;color:#fff;font-size:12px;line-height:1.6}
 .closure-banner-inner{padding-block:9px;text-align:center}
 .closure-banner p{color:inherit}
 .closure-banner strong{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
